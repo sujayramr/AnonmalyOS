@@ -1,0 +1,515 @@
+{
+  "run_id": "20260315_170408",
+  "steps": {
+    "parse": {
+      "templates": 40,
+      "total_lines": 177
+    },
+    "embed": {
+      "dim": 384,
+      "vectors": 177
+    },
+    "drift": {
+      "total_kl_windows": 6,
+      "kl_drift_events": 6,
+      "max_kl_score": 26.2165,
+      "adwin_drift_points": 0,
+      "drift_detected": true
+    },
+    "anomaly": {
+      "anomaly_count": 161,
+      "anomaly_rate": 90.96,
+      "iso_scores": [
+        -0.07666271498387633,
+        -0.06566398078162994,
+        -0.03298157187277284,
+        -0.036838142565341236,
+        -0.04308856866688726,
+        0.055258282592754226,
+        -0.036838142565341236,
+        -0.030187979857817182,
+        -0.0723105756611957,
+        -0.054463789667983376,
+        -0.036838142565341236,
+        0.055258282592754226,
+        -0.04308856866688726,
+        -0.10928829327593359,
+        -0.0411313192712679,
+        -0.023206161425419203,
+        -0.054463789667983376,
+        -0.05180684867965968,
+        -0.07523979890040855,
+        -0.023206161425419203,
+        0.055258282592754226,
+        -0.0446025901308551,
+        0.005169040872353259,
+        -0.023206161425419203,
+        -0.054463789667983376,
+        -0.05180684867965968,
+        -0.07523979890040855,
+        -0.023206161425419203,
+        0.055258282592754226,
+        -0.0446025901308551,
+        0.005169040872353259,
+        -0.023206161425419203,
+        -0.054463789667983376,
+        -0.05180684867965968,
+        -0.07523979890040855,
+        -0.023206161425419203,
+        0.055258282592754226,
+        -0.0446025901308551,
+        0.005169040872353259,
+        -0.023206161425419203,
+        -0.054463789667983376,
+        -0.05180684867965968,
+        -0.07523979890040855,
+        -0.023206161425419203,
+        0.055258282592754226,
+        -0.0446025901308551,
+        0.005169040872353259,
+        -0.023206161425419203,
+        -0.054463789667983376,
+        -0.05180684867965968,
+        -0.07523979890040855,
+        -0.023206161425419203,
+        0.055258282592754226,
+        -0.0446025901308551,
+        0.005169040872353259,
+        -0.023206161425419203,
+        -0.054463789667983376,
+        -0.05180684867965968,
+        -0.07523979890040855,
+        -0.023206161425419203,
+        0.055258282592754226,
+        -0.0446025901308551,
+        0.005169040872353259,
+        -0.023206161425419203,
+        -0.054463789667983376,
+        -0.05180684867965968,
+        -0.07523979890040855,
+        -0.023206161425419203,
+        0.055258282592754226,
+        -0.0446025901308551,
+        0.005169040872353259,
+        -0.023206161425419203,
+        -0.054463789667983376,
+        -0.05180684867965968,
+        -0.07523979890040855,
+        -0.023206161425419203,
+        0.055258282592754226,
+        -0.0446025901308551,
+        0.005169040872353259,
+        -0.023206161425419203,
+        -0.054463789667983376,
+        -0.05180684867965968,
+        -0.07523979890040855,
+        -0.044593541483399,
+        -0.04978339061085302,
+        -0.04523123176091837,
+        -0.04500406349787989,
+        -0.045062059753155914,
+        -0.040154019296556376,
+        -0.03806089217606001,
+        -0.06054815376259726,
+        -0.06088612197099663,
+        -0.011607918543218299,
+        -0.04022184821352248,
+        -0.05641593888031704,
+        -0.039144343575748475,
+        -0.03210510895421914,
+        -0.03094170310785349,
+        -0.03806089217606001,
+        -0.04022184821352248,
+        -0.06921436123321634,
+        -0.011607918543218299,
+        -0.04628670286730241,
+        -0.034944874097553424,
+        -0.019598524046657628,
+        -0.023206161425419203,
+        -0.0446025901308551,
+        0.055258282592754226,
+        -0.023206161425419203,
+        -0.0446025901308551,
+        -0.054463789667983376,
+        -0.023206161425419203,
+        -0.07523979890040855,
+        -0.05180684867965968,
+        0.005169040872353259,
+        0.055258282592754226,
+        -0.023206161425419203,
+        -0.0446025901308551,
+        -0.07523979890040855,
+        -0.023206161425419203,
+        -0.054463789667983376,
+        -0.0446025901308551,
+        0.005169040872353259,
+        -0.023206161425419203,
+        0.055258282592754226,
+        -0.0446025901308551,
+        0.005169040872353259,
+        -0.023206161425419203,
+        -0.054463789667983376,
+        -0.05180684867965968,
+        -0.07523979890040855,
+        0.005169040872353259,
+        -0.023206161425419203,
+        0.055258282592754226,
+        -0.0446025901308551,
+        -0.04022184821352248,
+        -0.03806089217606001,
+        -0.039144343575748475,
+        -0.0235217787286085,
+        0.0009787644257086558,
+        -0.03806089217606001,
+        -0.034944874097553424,
+        -0.022543593162193454,
+        -0.011607918543218299,
+        -0.04022184821352248,
+        -0.031510337272183775,
+        -0.034944874097553424,
+        -0.019598524046657628,
+        0.0009787644257086558,
+        -0.03806089217606001,
+        -0.04022184821352248,
+        -0.05117916060039218,
+        -0.011607918543218299,
+        -0.031510337272183775,
+        -0.034944874097553424,
+        -0.019598524046657628,
+        -0.04022184821352248,
+        -0.034944874097553424,
+        0.0009787644257086558,
+        -0.023206161425419203,
+        -0.0446025901308551,
+        0.055258282592754226,
+        -0.07523979890040855,
+        -0.023206161425419203,
+        -0.0446025901308551,
+        -0.054463789667983376,
+        0.005169040872353259,
+        -0.023206161425419203,
+        -0.0446025901308551,
+        0.055258282592754226,
+        -0.07523979890040855,
+        -0.023206161425419203,
+        -0.0446025901308551,
+        -0.054463789667983376,
+        0.005169040872353259,
+        -0.023206161425419203,
+        -0.0446025901308551
+      ]
+    }
+  },
+  "kl_scores": [
+    {
+      "window_start": 0,
+      "kl_score": 14.876758847429013
+    },
+    {
+      "window_start": 25,
+      "kl_score": 26.216536156937813
+    },
+    {
+      "window_start": 50,
+      "kl_score": 0.6153673316382002
+    },
+    {
+      "window_start": 75,
+      "kl_score": 21.85806267868551
+    },
+    {
+      "window_start": 100,
+      "kl_score": 12.764791168129886
+    },
+    {
+      "window_start": 125,
+      "kl_score": 0.6332211510284736
+    }
+  ],
+  "risk_windows": [
+    {
+      "window_start": 0,
+      "window_end": 25,
+      "risk_score": 74.0,
+      "risk_level": "HIGH"
+    },
+    {
+      "window_start": 12,
+      "window_end": 37,
+      "risk_score": 74.0,
+      "risk_level": "HIGH"
+    },
+    {
+      "window_start": 24,
+      "window_end": 49,
+      "risk_score": 74.0,
+      "risk_level": "HIGH"
+    },
+    {
+      "window_start": 36,
+      "window_end": 61,
+      "risk_score": 49.38,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "window_start": 48,
+      "window_end": 73,
+      "risk_score": 51.38,
+      "risk_level": "HIGH"
+    },
+    {
+      "window_start": 60,
+      "window_end": 85,
+      "risk_score": 74.0,
+      "risk_level": "HIGH"
+    },
+    {
+      "window_start": 72,
+      "window_end": 97,
+      "risk_score": 82.0,
+      "risk_level": "CRITICAL"
+    },
+    {
+      "window_start": 84,
+      "window_end": 109,
+      "risk_score": 84.4,
+      "risk_level": "CRITICAL"
+    },
+    {
+      "window_start": 96,
+      "window_end": 121,
+      "risk_score": 79.2,
+      "risk_level": "CRITICAL"
+    },
+    {
+      "window_start": 108,
+      "window_end": 133,
+      "risk_score": 53.6,
+      "risk_level": "HIGH"
+    },
+    {
+      "window_start": 120,
+      "window_end": 145,
+      "risk_score": 56.8,
+      "risk_level": "HIGH"
+    },
+    {
+      "window_start": 132,
+      "window_end": 157,
+      "risk_score": 54.4,
+      "risk_level": "HIGH"
+    },
+    {
+      "window_start": 144,
+      "window_end": 169,
+      "risk_score": 52.0,
+      "risk_level": "HIGH"
+    }
+  ],
+  "overall_risk": {
+    "peak_score": 84.4,
+    "avg_score": 66.09,
+    "peak_level": "CRITICAL",
+    "trend": "stable",
+    "high_risk_windows": 12
+  },
+  "shap": {
+    "available": true,
+    "text": "Anomaly Score: -0.1093 (more negative = more anomalous)\nTop contributing embedding dimensions:\n  1. Dimension emb_178: SHAP=-0.1008 (\u2193 decreases anomaly score)\n  2. Dimension emb_105: SHAP=-0.0940 (\u2193 decreases anomaly score)\n  3. Dimension emb_303: SHAP=-0.0858 (\u2193 decreases anomaly score)\n  4. Dimension emb_88: SHAP=-0.0769 (\u2193 decreases anomaly score)\n  5. Dimension emb_95: SHAP=-0.0757 (\u2193 decreases anomaly score)\n\nInterpretation: The semantic content of this log entry deviates significantly from the normal baseline in the highlighted dimensions, suggesting an unusual system behaviour pattern.",
+    "image_path": "D:\\AnomalyOS_MERN\\output\\20260315_170408\\shap_summary.png",
+    "top_features": [
+      {
+        "dim": "emb_178",
+        "importance": 0.060308836588263484
+      },
+      {
+        "dim": "emb_174",
+        "importance": 0.0532811793371104
+      },
+      {
+        "dim": "emb_114",
+        "importance": 0.049873114486830315
+      },
+      {
+        "dim": "emb_255",
+        "importance": 0.04727120742518454
+      },
+      {
+        "dim": "emb_119",
+        "importance": 0.04259268961492926
+      },
+      {
+        "dim": "emb_106",
+        "importance": 0.04070982670104134
+      },
+      {
+        "dim": "emb_216",
+        "importance": 0.04006612249631436
+      },
+      {
+        "dim": "emb_65",
+        "importance": 0.039283612835407246
+      },
+      {
+        "dim": "emb_218",
+        "importance": 0.03653954949229956
+      },
+      {
+        "dim": "emb_95",
+        "importance": 0.03486591545436533
+      }
+    ],
+    "worst_score": -0.10928829327593359,
+    "sample_positive": [
+      {
+        "dim": "emb_174",
+        "value": 0.0598468217253685
+      },
+      {
+        "dim": "emb_218",
+        "value": 0.05132070394232869
+      },
+      {
+        "dim": "emb_146",
+        "value": 0.037283149920403956
+      },
+      {
+        "dim": "emb_356",
+        "value": 0.03274965213611722
+      },
+      {
+        "dim": "emb_255",
+        "value": 0.028430253053084015
+      }
+    ],
+    "sample_negative": [
+      {
+        "dim": "emb_178",
+        "value": -0.1007748868316412
+      },
+      {
+        "dim": "emb_105",
+        "value": -0.09400687183253467
+      },
+      {
+        "dim": "emb_303",
+        "value": -0.08577894877642393
+      },
+      {
+        "dim": "emb_88",
+        "value": -0.07687940392643214
+      },
+      {
+        "dim": "emb_95",
+        "value": -0.07567185821942984
+      }
+    ]
+  },
+  "incident_report": {
+    "incident_report": {
+      "generated_at": "2026-03-15 17:04:55",
+      "severity": "CRITICAL",
+      "risk_score": 84.4,
+      "trend": "stable",
+      "summary": {
+        "anomaly_analysis": "Anomalous behaviour detected. Multiple correlated failures identified.",
+        "root_cause": "PRIMARY ROOT CAUSE:\nResource exhaustion or network partition in the affected node(s). The failure pattern suggests an upstream I/O bottleneck that cascaded to dependent services.\n\nCONTRIBUTING FACTORS:\n1. DataNode I/O saturation causing block transfer failures\n2. Failed block replication triggering retry storms\n3. Network instability between NameNode and DataNodes\n\nCAUSAL CHAIN:\nDisk I/O overload \u2192 Block receive failures \u2192 PacketResponder timeouts \u2192 NameNode marks blocks corrupt \u2192 Cascading failures across nodes\n\nAFFECTED COMPONENTS:\nDataNode DataXceiver, PacketResponder threads, FSNameSystem",
+        "shap_explanation": "Anomaly Score: -0.1093 (more negative = more anomalous)\nTop contributing embedding dimensions:\n  1. Dimension emb_178: SHAP=-0.1008 (\u2193 decreases anomaly score)\n  2. Dimension emb_105: SHAP=-0.0940 (\u2193 decreases anomaly score)\n  3. Dimension emb_303: SHAP=-0.0858 (\u2193 decreases anomaly score)\n  4. Dimension emb_88: SHAP=-0.0769 (\u2193 decreases anomaly score)\n  5. Dimension emb_95: SHAP=-0.0757 (\u2193 decreases anomaly score)\n\nInterpretation: The semantic content of this log entry deviates significantly from the normal baseline in the highlighted dimensions, suggesting an unusual system behaviour pattern."
+      },
+      "evidence": {
+        "anomalous_log_count": 20,
+        "drift_events": 6,
+        "sample_logs": [
+          "081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_-1608999687919862906 src: /10.251.43.247:49019 dest: /10.251.43.247:50010",
+          "081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_-1608999687919862906 terminating",
+          "081109 203519 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand3 blk_-1608999687919862906"
+        ]
+      },
+      "recommendations": [
+        "Check CPU, memory, and disk I/O on affected DataNodes immediately.",
+        "Review network connectivity between NameNode and DataNodes.",
+        "Check for recent deployments or configuration changes.",
+        "Increase replication factor for critical data blocks.",
+        "Set up alerting on block failure rate exceeding 1% per hour."
+      ]
+    }
+  },
+  "log_levels": [
+    {
+      "level": "UNKNOWN",
+      "count": 97
+    },
+    {
+      "level": "INFO",
+      "count": 63
+    },
+    {
+      "level": "ERROR",
+      "count": 10
+    },
+    {
+      "level": "WARN",
+      "count": 7
+    }
+  ],
+  "anomaly_windows": [
+    {
+      "window": 0,
+      "count": 44
+    },
+    {
+      "window": 50,
+      "count": 46
+    },
+    {
+      "window": 100,
+      "count": 46
+    },
+    {
+      "window": 150,
+      "count": 25
+    }
+  ],
+  "top_templates": [
+    {
+      "template": "081109 <*> <*> INFO dfs.DataNode$DataXceiver: Receiving block <*> src: <*> dest: <*>",
+      "count": 30
+    },
+    {
+      "template": "081109 <*> <*> INFO dfs.DataNode$PacketResponder: PacketResponder <*> for block <*> terminating",
+      "count": 19
+    },
+    {
+      "template": "BLOCK* NameSystem.addStoredBlock: blockMap updated: <*> is added to <*> size 67108864",
+      "count": 15
+    },
+    {
+      "template": "Verification succeeded for <*>",
+      "count": 14
+    },
+    {
+      "template": "Served block <*> to <*>",
+      "count": 14
+    },
+    {
+      "template": "081109 <*> <*> INFO dfs.DataNode$PacketResponder: Received block <*> src: <*> of size 67108864 in 0 secs",
+      "count": 11
+    }
+  ],
+  "sample_logs": [
+    "081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_-1608999687919862906 src: /10.251.43.247:49019 dest: /10.251.43.247:50010",
+    "081109 203518 143 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_-1608999687919862906 terminating",
+    "081109 203519 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand3 blk_-1608999687919862906",
+    "081109 203519 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_-1608999687919862907 src: /10.251.43.248:49020 dest: /10.251.43.248:50010",
+    "081109 203519 143 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_-1608999687919862907 terminating"
+  ],
+  "meta": {
+    "run_id": "20260315_170408",
+    "timestamp": "2026-03-15T17:04:55.480609",
+    "log_format": "HDFS",
+    "total_logs": 177,
+    "anomaly_count": 161,
+    "anomaly_rate": 90.96,
+    "models_trained": false
+  }
+}

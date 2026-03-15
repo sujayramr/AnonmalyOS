@@ -1,0 +1,29 @@
+{
+  "incident_report": {
+    "generated_at": "2026-03-15 21:17:57",
+    "severity": "CRITICAL",
+    "risk_score": 90.0,
+    "trend": "stable",
+    "summary": {
+      "anomaly_analysis": "Anomalous behaviour detected. Multiple correlated failures identified.",
+      "root_cause": "PRIMARY ROOT CAUSE:\nResource exhaustion or network partition in the affected node(s). The failure pattern suggests an upstream I/O bottleneck that cascaded to dependent services.\n\nCONTRIBUTING FACTORS:\n1. DataNode I/O saturation causing block transfer failures\n2. Failed block replication triggering retry storms\n3. Network instability between NameNode and DataNodes\n\nCAUSAL CHAIN:\nDisk I/O overload \u2192 Block receive failures \u2192 PacketResponder timeouts \u2192 NameNode marks blocks corrupt \u2192 Cascading failures across nodes\n\nAFFECTED COMPONENTS:\nDataNode DataXceiver, PacketResponder threads, FSNameSystem",
+      "shap_explanation": "Anomaly Score: -0.0677 (more negative = more anomalous)\nTop contributing embedding dimensions:\n  1. Dimension emb_11: SHAP=-0.0914 (\u2193 decreases anomaly score)\n  2. Dimension emb_114: SHAP=-0.0644 (\u2193 decreases anomaly score)\n  3. Dimension emb_255: SHAP=-0.0591 (\u2193 decreases anomaly score)\n  4. Dimension emb_324: SHAP=-0.0470 (\u2193 decreases anomaly score)\n  5. Dimension emb_106: SHAP=0.0464 (\u2191 increases anomaly score)\n\nInterpretation: The semantic content of this log entry deviates significantly from the normal baseline in the highlighted dimensions, suggesting an unusual system behaviour pattern."
+    },
+    "evidence": {
+      "anomalous_log_count": 20,
+      "drift_events": 9,
+      "sample_logs": [
+        "081109 200000 158 INFO dfs.DataNode$DataXceiver: Receiving block blk_-9157658137485437710 src: /10.251.203.80:49010 dest: /10.251.27.98:50014",
+        "081109 200000 158 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_-9157658137485437710 terminating",
+        "081109 200000 158 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand1 blk_-9157658137485437710"
+      ]
+    },
+    "recommendations": [
+      "Check CPU, memory, and disk I/O on affected DataNodes immediately.",
+      "Review network connectivity between NameNode and DataNodes.",
+      "Check for recent deployments or configuration changes.",
+      "Increase replication factor for critical data blocks.",
+      "Set up alerting on block failure rate exceeding 1% per hour."
+    ]
+  }
+}
