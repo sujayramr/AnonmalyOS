@@ -1,3 +1,4 @@
+// Layout.jsx
 import React from "react";
 import { Outlet, NavLink } from "react-router-dom";
 import { motion } from "framer-motion";

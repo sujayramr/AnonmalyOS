@@ -1,0 +1,1159 @@
+{
+  "run_id": "20260428_195322",
+  "steps": {
+    "parse": {
+      "templates": 29,
+      "total_lines": 500
+    },
+    "embed": {
+      "dim": 384,
+      "vectors": 500
+    },
+    "drift": {
+      "total_kl_windows": 18,
+      "kl_drift_events": 8,
+      "max_kl_score": 23.6115,
+      "adwin_drift_points": 0,
+      "drift_detected": true
+    },
+    "anomaly": {
+      "anomaly_count": 56,
+      "anomaly_rate": 11.2,
+      "iso_scores": [
+        0.004163330770532214,
+        -0.008796765092620173,
+        -0.019088823623497397,
+        -0.01415577409039126,
+        -0.0108050995235075,
+        0.09823467872287822,
+        0.020059124176937226,
+        0.046938291209403404,
+        0.009436521732580139,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        -0.01933542220268969,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        -0.01933542220268969,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        -0.01933542220268969,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        -0.01933542220268969,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        -0.01933542220268969,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        -0.01933542220268969,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        -0.01933542220268969,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        -0.01933542220268969,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        -0.01933542220268969,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        -0.01933542220268969,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.025390787743436394,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        -0.0187946589986695,
+        0.045595329439287235,
+        -0.02330006151934505,
+        -0.02967955722362925,
+        -0.020512255551119574,
+        -0.026129145012477317,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        -0.0038446157887328525,
+        0.045595329439287235,
+        -0.004780499679569727,
+        -0.030880798539102416,
+        0.015133999532997766,
+        -0.0072514969304984245,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.09823467872287822,
+        0.045595329439287235,
+        0.046938291209403404,
+        0.03270823156160618,
+        0.002888539351872166,
+        0.007593386697753335,
+        -0.016211934550326546,
+        -0.006643407336665796,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838,
+        0.09823467872287822,
+        0.06531947477183114,
+        -0.025350641898481796,
+        0.03765147109646838
+      ],
+      "detector_agreement": {
+        "all_three": 11,
+        "iso_only": 82,
+        "lof_only": 42,
+        "ae_only": 0
+      },
+      "contamination_used": 0.2
+    },
+    "correlation": {
+      "pairs_found": 0,
+      "rca_candidates": []
+    }
+  },
+  "kl_scores": [
+    {
+      "window_start": 0,
+      "kl_score": 22.89780031673189
+    },
+    {
+      "window_start": 25,
+      "kl_score": 0.0
+    },
+    {
+      "window_start": 50,
+      "kl_score": 0.0
+    },
+    {
+      "window_start": 75,
+      "kl_score": 0.0
+    },
+    {
+      "window_start": 100,
+      "kl_score": 22.85333137839344
+    },
+    {
+      "window_start": 125,
+      "kl_score": 19.23247760530485
+    },
+    {
+      "window_start": 150,
+      "kl_score": 1.4748652805035307
+    },
+    {
+      "window_start": 175,
+      "kl_score": 0.0023556611755449486
+    },
+    {
+      "window_start": 200,
+      "kl_score": 23.611477348844396
+    },
+    {
+      "window_start": 225,
+      "kl_score": 0.42848018689745415
+    },
+    {
+      "window_start": 250,
+      "kl_score": 19.602580904900304
+    },
+    {
+      "window_start": 275,
+      "kl_score": 21.280398013369584
+    },
+    {
+      "window_start": 300,
+      "kl_score": 0.45336828382996963
+    },
+    {
+      "window_start": 325,
+      "kl_score": 19.8759658118827
+    },
+    {
+      "window_start": 350,
+      "kl_score": 0.0016008534406249941
+    },
+    {
+      "window_start": 375,
+      "kl_score": 0.0016008548388981303
+    },
+    {
+      "window_start": 400,
+      "kl_score": 0.0016008534954592701
+    },
+    {
+      "window_start": 425,
+      "kl_score": 0.0016008548388981303
+    }
+  ],
+  "risk_windows": [
+    {
+      "window_start": 0,
+      "window_end": 25,
+      "risk_score": 50.8,
+      "risk_level": "HIGH"
+    },
+    {
+      "window_start": 12,
+      "window_end": 37,
+      "risk_score": 35.56,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "window_start": 24,
+      "window_end": 49,
+      "risk_score": 24.89,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 36,
+      "window_end": 61,
+      "risk_score": 17.42,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 48,
+      "window_end": 73,
+      "risk_score": 12.2,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 60,
+      "window_end": 85,
+      "risk_score": 8.54,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 72,
+      "window_end": 97,
+      "risk_score": 5.98,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 84,
+      "window_end": 109,
+      "risk_score": 13.18,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 96,
+      "window_end": 121,
+      "risk_score": 18.23,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 108,
+      "window_end": 133,
+      "risk_score": 21.76,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 120,
+      "window_end": 145,
+      "risk_score": 24.23,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 132,
+      "window_end": 157,
+      "risk_score": 28.28,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "window_start": 144,
+      "window_end": 169,
+      "risk_score": 28.72,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "window_start": 156,
+      "window_end": 181,
+      "risk_score": 21.34,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 168,
+      "window_end": 193,
+      "risk_score": 16.17,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 180,
+      "window_end": 205,
+      "risk_score": 21.54,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 192,
+      "window_end": 217,
+      "risk_score": 25.3,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "window_start": 204,
+      "window_end": 229,
+      "risk_score": 20.48,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 216,
+      "window_end": 241,
+      "risk_score": 17.1,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 228,
+      "window_end": 253,
+      "risk_score": 22.19,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 240,
+      "window_end": 265,
+      "risk_score": 25.76,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "window_start": 252,
+      "window_end": 277,
+      "risk_score": 27.64,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "window_start": 264,
+      "window_end": 289,
+      "risk_score": 28.35,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "window_start": 276,
+      "window_end": 301,
+      "risk_score": 21.48,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 288,
+      "window_end": 313,
+      "risk_score": 16.67,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 300,
+      "window_end": 325,
+      "risk_score": 13.3,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 312,
+      "window_end": 337,
+      "risk_score": 22.87,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 324,
+      "window_end": 349,
+      "risk_score": 30.59,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "window_start": 336,
+      "window_end": 361,
+      "risk_score": 24.66,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 348,
+      "window_end": 373,
+      "risk_score": 20.51,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 360,
+      "window_end": 385,
+      "risk_score": 17.6,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 372,
+      "window_end": 397,
+      "risk_score": 15.57,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 384,
+      "window_end": 409,
+      "risk_score": 14.14,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 396,
+      "window_end": 421,
+      "risk_score": 13.15,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 408,
+      "window_end": 433,
+      "risk_score": 12.45,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 420,
+      "window_end": 445,
+      "risk_score": 11.96,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 432,
+      "window_end": 457,
+      "risk_score": 11.61,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 444,
+      "window_end": 469,
+      "risk_score": 11.37,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 456,
+      "window_end": 481,
+      "risk_score": 11.2,
+      "risk_level": "LOW"
+    },
+    {
+      "window_start": 468,
+      "window_end": 493,
+      "risk_score": 11.08,
+      "risk_level": "LOW"
+    }
+  ],
+  "overall_risk": {
+    "peak_score": 50.8,
+    "avg_score": 19.9,
+    "peak_level": "HIGH",
+    "trend": "stable",
+    "high_risk_windows": 1
+  },
+  "shap": {
+    "available": true,
+    "text": "Anomaly Score: -0.0297 (more negative = more anomalous)\nTop contributing factors:\n  1. emb_130: SHAP=-0.0879 (\u2191 pushes toward anomaly)\n  2. emb_75: SHAP=-0.0488 (\u2191 pushes toward anomaly)\n  3. emb_227: SHAP=-0.0475 (\u2191 pushes toward anomaly)\n  4. emb_303: SHAP=-0.0445 (\u2191 pushes toward anomaly)\n  5. emb_71: SHAP=-0.0391 (\u2191 pushes toward anomaly)\n\nInterpretation: The semantic content of this log entry deviates significantly from the normal baseline in the highlighted dimensions, indicating an unusual system behaviour pattern not seen during training.",
+    "image_path": "D:\\AnomalyOS_MERN\\output\\20260428_195322\\shap_summary.png",
+    "top_features": [
+      {
+        "dim": "emb_265",
+        "importance": 0.04610826919027607
+      },
+      {
+        "dim": "emb_142",
+        "importance": 0.0422314002127852
+      },
+      {
+        "dim": "emb_146",
+        "importance": 0.03439952068431304
+      },
+      {
+        "dim": "emb_321",
+        "importance": 0.032646223913878225
+      },
+      {
+        "dim": "emb_63",
+        "importance": 0.03158723846022038
+      },
+      {
+        "dim": "emb_241",
+        "importance": 0.03158323753715961
+      },
+      {
+        "dim": "emb_27",
+        "importance": 0.031337066653650256
+      },
+      {
+        "dim": "emb_95",
+        "importance": 0.030293350782338545
+      },
+      {
+        "dim": "emb_73",
+        "importance": 0.02966563221076506
+      },
+      {
+        "dim": "emb_152",
+        "importance": 0.028588030503317704
+      }
+    ],
+    "worst_score": -0.02967955722362925,
+    "sample_positive": [
+      {
+        "dim": "emb_11",
+        "value": 0.02086950541473925
+      },
+      {
+        "dim": "emb_62",
+        "value": 0.014417592827230692
+      },
+      {
+        "dim": "emb_41",
+        "value": 0.014383432890754192
+      },
+      {
+        "dim": "emb_277",
+        "value": 0.013366718939505518
+      },
+      {
+        "dim": "emb_43",
+        "value": 0.012004662663675844
+      }
+    ],
+    "sample_negative": [
+      {
+        "dim": "emb_130",
+        "value": -0.08789951706537977
+      },
+      {
+        "dim": "emb_75",
+        "value": -0.04881172004155815
+      },
+      {
+        "dim": "emb_227",
+        "value": -0.047474974673241375
+      },
+      {
+        "dim": "emb_303",
+        "value": -0.044475541319698095
+      },
+      {
+        "dim": "emb_71",
+        "value": -0.039089148706407284
+      }
+    ],
+    "cluster_shap": [
+      {
+        "cluster_id": 8,
+        "count": 1,
+        "mean_shap": 0.007209
+      },
+      {
+        "cluster_id": 10,
+        "count": 1,
+        "mean_shap": 0.007173
+      },
+      {
+        "cluster_id": 9,
+        "count": 1,
+        "mean_shap": 0.007041
+      },
+      {
+        "cluster_id": 2,
+        "count": 1,
+        "mean_shap": 0.00704
+      },
+      {
+        "cluster_id": 7,
+        "count": 1,
+        "mean_shap": 0.006822
+      },
+      {
+        "cluster_id": 6,
+        "count": 1,
+        "mean_shap": 0.006794
+      }
+    ]
+  },
+  "incident_report": {
+    "incident_report": {
+      "generated_at": "2026-04-28 19:53:52",
+      "severity": "HIGH",
+      "risk_score": 50.8,
+      "trend": "stable",
+      "summary": {
+        "anomaly_analysis": "ANOMALY TYPE: Data corruption or incomplete data transfer issue\n\nAFFECTED COMPONENTS:\n- dfs.DataNode$DataXceiver\n- dfs.DataNode$PacketResponder\n- dfs.FSNamesystem\n- dfs.DataNode\n\nSEVERITY: HIGH\nJustification: The presence of an EOFException (End Of File Exception) in the log indicates a potential data corruption or incomplete data transfer issue, which can lead to data loss or inconsistencies.\n\nURGENCY: immediate\nReasoning: The high risk score and stable trend indicate a persistent issue that requires immediate attention to prevent further data corruption or loss.",
+        "root_cause": "PRIMARY ROOT CAUSE: \nThe primary root cause of the data corruption or incomplete data transfer issue appears to be a problem with the dfs.DataNode$DataXceiver component, which is responsible for handling data transfers between nodes. The presence of an EOFException in the log suggests that the DataXceiver is not properly handling the end of a file transfer, leading to data corruption or incomplete data transfer.\n\nCONTRIBUTING FACTORS:\n1. Insufficient buffer size in dfs.DataNode$DataXceiver, causing data to be truncated or lost during transfer.\n2. Inefficient packet handling in dfs.DataNode$PacketResponder, leading to delays or failures in data transfer.\n3. Inadequate monitoring and logging in dfs.FSNamesystem, making it difficult to detect and diagnose data corruption issues.\n\nCAUSAL CHAIN: \nDataXceiver  ->  PacketResponder  ->  FSNamesystem\n\nAFFECTED COMPONENTS: dfs.DataNode$DataXceiver, dfs.DataNode$PacketResponder, dfs.FSNamesystem, dfs.DataNode",
+        "shap_explanation": "Anomaly Score: -0.0297 (more negative = more anomalous)\nTop contributing factors:\n  1. emb_130: SHAP=-0.0879 (\u2191 pushes toward anomaly)\n  2. emb_75: SHAP=-0.0488 (\u2191 pushes toward anomaly)\n  3. emb_227: SHAP=-0.0475 (\u2191 pushes toward anomaly)\n  4. emb_303: SHAP=-0.0445 (\u2191 pushes toward anomaly)\n  5. emb_71: SHAP=-0.0391 (\u2191 pushes toward anomaly)\n\nInterpretation: The semantic content of this log entry deviates significantly from the normal baseline in the highlighted dimensions, indicating an unusual system behaviour pattern not seen during training."
+      },
+      "evidence": {
+        "anomalous_log_count": 20,
+        "drift_events": 8,
+        "sample_logs": [
+          "081109 200000 106 INFO dfs.DataNode$DataXceiver: Receiving block blk_-8973152073595389538 src: /10.251.107.227:49017 dest: /10.251.203.80:50011",
+          "081109 200000 106 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_-8973152073595389538 terminating",
+          "081109 200000 106 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand2 blk_-8973152073595389538"
+        ],
+        "top_shap_dims": [
+          {
+            "dim": "emb_265",
+            "importance": 0.04610826919027607
+          },
+          {
+            "dim": "emb_142",
+            "importance": 0.0422314002127852
+          },
+          {
+            "dim": "emb_146",
+            "importance": 0.03439952068431304
+          },
+          {
+            "dim": "emb_321",
+            "importance": 0.032646223913878225
+          },
+          {
+            "dim": "emb_63",
+            "importance": 0.03158723846022038
+          }
+        ],
+        "anomalous_clusters": [
+          {
+            "cluster_id": 12,
+            "template": "Replication succeeded for block <*>",
+            "count": 43
+          },
+          {
+            "cluster_id": 4,
+            "template": "Served block <*> to /10.251.27.98",
+            "count": 2
+          },
+          {
+            "cluster_id": 1,
+            "template": "081109 200000 106 INFO dfs.DataNode$DataXceiver: Receiving block blk_-8973152073595389538 src: /10.251.107.227:49017 dest: /10.251.203.80:50011",
+            "count": 1
+          },
+          {
+            "cluster_id": 2,
+            "template": "081109 200000 106 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_-8973152073595389538 terminating",
+            "count": 1
+          }
+        ]
+      },
+      "recommendations": [
+        "Increase the buffer size in dfs.DataNode$DataXceiver to 1024KB to prevent data truncation or loss during transfer.",
+        "Implement a packet handling optimization in dfs.DataNode$PacketResponder to reduce delays or failures in data transfer by adding a 200ms timeout for packet responses.",
+        "Configure dfs.FSNamesystem to log data transfer events at the DEBUG level to improve monitoring and logging of data corruption issues.",
+        "Monitor the dfs.DataNode$DataXceiver component for EOFExceptions and trigger a alert when the error rate exceeds 0.1% to detect potential data corruption issues.",
+        "Verify that dfs.DataNode$PacketResponder is properly handling packet responses by checking the packet response rate against the expected rate of 500 packets per second."
+      ]
+    }
+  },
+  "log_levels": [
+    {
+      "level": "UNKNOWN",
+      "count": 228
+    },
+    {
+      "level": "INFO",
+      "count": 215
+    },
+    {
+      "level": "ERROR",
+      "count": 38
+    },
+    {
+      "level": "WARN",
+      "count": 19
+    }
+  ],
+  "anomaly_windows": [
+    {
+      "window": 0,
+      "count": 6
+    },
+    {
+      "window": 50,
+      "count": 0
+    },
+    {
+      "window": 100,
+      "count": 0
+    },
+    {
+      "window": 150,
+      "count": 5
+    },
+    {
+      "window": 200,
+      "count": 0
+    },
+    {
+      "window": 250,
+      "count": 0
+    },
+    {
+      "window": 300,
+      "count": 7
+    },
+    {
+      "window": 350,
+      "count": 13
+    },
+    {
+      "window": 400,
+      "count": 12
+    },
+    {
+      "window": 450,
+      "count": 13
+    }
+  ],
+  "top_templates": [
+    {
+      "template": "Replication succeeded for block <*>",
+      "count": 42
+    },
+    {
+      "template": "081109 200000 106 INFO dfs.DataNode$DataXceiver: Receiving block blk_-8973152073595389538 src: /10.251.107.227:49017 dest: /10.251.203.80:50011",
+      "count": 1
+    },
+    {
+      "template": "081109 200000 106 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_-8973152073595389538 terminating",
+      "count": 1
+    },
+    {
+      "template": "BLOCK* NameSystem.allocateBlock: /user/root/rand2 blk_-8973152073595389538",
+      "count": 1
+    },
+    {
+      "template": "Served block blk_-8973152073595389538 to /10.251.27.98",
+      "count": 1
+    },
+    {
+      "template": "081109 200000 106 INFO dfs.DataNode$DataXceiver: writeBlock blk_-8973152073595389538 received exception java.io.EOFException: Nothing to read from socket",
+      "count": 1
+    }
+  ],
+  "sample_logs": [
+    "081109 200000 106 INFO dfs.DataNode$DataXceiver: Receiving block blk_-8973152073595389538 src: /10.251.107.227:49017 dest: /10.251.203.80:50011",
+    "081109 200000 106 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_-8973152073595389538 terminating",
+    "081109 200000 106 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand2 blk_-8973152073595389538",
+    "081109 200000 106 INFO dfs.DataNode: Served block blk_-8973152073595389538 to /10.251.27.98",
+    "081109 200000 106 INFO dfs.DataNode$DataXceiver: writeBlock blk_-8973152073595389538 received exception java.io.EOFException: Nothing to read from socket"
+  ],
+  "meta": {
+    "run_id": "20260428_195322",
+    "timestamp": "2026-04-28T19:53:52.152199",
+    "log_format": "HDFS",
+    "total_logs": 500,
+    "anomaly_count": 56,
+    "anomaly_rate": 11.2,
+    "models_trained": false
+  }
+}

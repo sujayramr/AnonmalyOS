@@ -1,0 +1,73 @@
+{
+  "incident_report": {
+    "generated_at": "2026-04-22 23:19:03",
+    "severity": "MEDIUM",
+    "risk_score": 40.6,
+    "trend": "decreasing",
+    "summary": {
+      "anomaly_analysis": "ANOMALY TYPE: Data Node Block Transfer Anomaly\n\nAFFECTED COMPONENTS:\n- dfs.DataNode$DataXceiver\n- dfs.DataNode$PacketResponder\n- dfs.FSNamesystem\n- dfs.DataNode\n\nSEVERITY: MEDIUM\nJustification: The anomaly involves a block transfer exception and block allocation failure, but does not indicate a complete system failure.\n\nURGENCY: monitor\nReasoning: The risk score is decreasing, and there are no high-risk windows, indicating that the anomaly is not currently causing significant disruption. However, continued monitoring is necessary to ensure the issue does not escalate.",
+      "root_cause": "PRIMARY ROOT CAUSE: \nThe primary root cause of the Data Node Block Transfer Anomaly is a block transfer exception and block allocation failure in the dfs.DataNode$DataXceiver and dfs.DataNode$PacketResponder components. This issue is likely caused by a miscommunication or mismatch between the DataNode and the FSNamesystem, leading to an inability to transfer blocks and allocate space.\n\nCONTRIBUTING FACTORS:\n1. Inconsistent or outdated metadata in the FSNamesystem, causing the DataNode to request incorrect block transfers.\n2. Insufficient resources (e.g., memory, disk space) on the DataNode, leading to block allocation failures.\n3. Network connectivity issues between the DataNode and the FSNamesystem, causing communication failures.\n\nCAUSAL CHAIN: \nDataNode miscommunication  ->  FSNamesystem metadata inconsistency  ->  Block transfer exception and allocation failure.\n\nAFFECTED COMPONENTS: dfs.DataNode$DataXceiver, dfs.DataNode$PacketResponder, dfs.FSNamesystem, dfs.DataNode",
+      "shap_explanation": "Anomaly Score: -0.0324 (more negative = more anomalous)\nTop contributing factors:\n  1. emb_130: SHAP=-0.0938 (\u2191 pushes toward anomaly)\n  2. emb_75: SHAP=-0.0517 (\u2191 pushes toward anomaly)\n  3. emb_227: SHAP=-0.0489 (\u2191 pushes toward anomaly)\n  4. emb_136: SHAP=-0.0468 (\u2191 pushes toward anomaly)\n  5. emb_330: SHAP=-0.0425 (\u2191 pushes toward anomaly)\n\nInterpretation: The semantic content of this log entry deviates significantly from the normal baseline in the highlighted dimensions, indicating an unusual system behaviour pattern not seen during training."
+    },
+    "evidence": {
+      "anomalous_log_count": 20,
+      "drift_events": 9,
+      "sample_logs": [
+        "081109 200000 180 INFO dfs.DataNode$DataXceiver: Receiving block blk_-1175981807313873482 src: /10.251.203.80:49010 dest: /10.251.27.98:50010",
+        "081109 200000 180 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_-1175981807313873482 terminating",
+        "081109 200000 180 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand8 blk_-1175981807313873482"
+      ],
+      "top_shap_dims": [
+        {
+          "dim": "emb_75",
+          "importance": 0.03638373714005572
+        },
+        {
+          "dim": "emb_315",
+          "importance": 0.03427966257159133
+        },
+        {
+          "dim": "emb_149",
+          "importance": 0.027143624095479026
+        },
+        {
+          "dim": "emb_41",
+          "importance": 0.026849796018842603
+        },
+        {
+          "dim": "emb_330",
+          "importance": 0.023747806512098766
+        }
+      ],
+      "anomalous_clusters": [
+        {
+          "cluster_id": 9,
+          "template": "081109 <*> <*> ERROR dfs.DataNode$DataXceiver: writeBlock <*> got exception java.net.SocketTimeoutException: Read timed out",
+          "count": 153
+        },
+        {
+          "cluster_id": 10,
+          "template": "BLOCK* NameSystem.allocateBlock: Cannot allocate block <*> insufficient replication factor",
+          "count": 129
+        },
+        {
+          "cluster_id": 12,
+          "template": "Replication succeeded for block <*>",
+          "count": 89
+        },
+        {
+          "cluster_id": 7,
+          "template": "BLOCK* NameSystem.addStoredBlock: Invalid block blkList for <*>",
+          "count": 66
+        }
+      ]
+    },
+    "recommendations": [
+      "Verify the consistency and currency of the FSNamesystem metadata by running the command \"hdfs dfsadmin -report\" on all DataNodes and checking for any discrepancies in block counts and replication factors.",
+      "Increase the available memory on DataNodes experiencing block allocation failures by adding 8GB of RAM to each affected node, as indicated by the \"java.lang.OutOfMemoryError\" exceptions in the dfs.DataNode$DataXceiver logs.",
+      "Resolve network connectivity issues between DataNodes and the FSNamesystem by restarting the dfs.DataNode and dfs.FSNamesystem services on all affected nodes and verifying that the DataNode can successfully communicate with the FSNamesystem using the \"dfs.datanode.http.address\" property.",
+      "Run a full block report on the affected DataNodes using the command \"hdfs dfsadmin -report -blocks\" to identify any inconsistencies in block allocation and replication, and correct any discrepancies found.",
+      "Monitor the \"dfs.datanode.net.io.bytesread\" and \"dfs.datanode.net.io.byteswritten\" metrics on the DataNodes experiencing block transfer exceptions to detect any network I/O bottlenecks and adjust the network configuration as needed to prevent future block transfer failures."
+    ]
+  }
+}

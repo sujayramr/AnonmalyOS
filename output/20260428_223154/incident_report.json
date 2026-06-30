@@ -1,0 +1,73 @@
+{
+  "incident_report": {
+    "generated_at": "2026-04-28 22:32:43",
+    "severity": "HIGH",
+    "risk_score": 50.8,
+    "trend": "stable",
+    "summary": {
+      "anomaly_analysis": "ANOMALY TYPE: Data corruption or network issue causing block transfer failures.\n\nAFFECTED COMPONENTS:\n- dfs.DataNode$DataXceiver\n- dfs.DataNode$PacketResponder\n- dfs.FSNamesystem\n- dfs.DataNode\n\nSEVERITY: HIGH\nJustification: The presence of an EOFException during block transfer and repeated failures to serve blocks indicate a high likelihood of data corruption or network issues.\n\nURGENCY: immediate\nReasoning: The risk level is HIGH, and the trend is stable, indicating a persistent issue that requires immediate attention to prevent further data corruption or system instability.",
+      "root_cause": "PRIMARY ROOT CAUSE: \nThe primary root cause of the anomaly is a network issue causing data corruption or block transfer failures. This is indicated by the presence of an EOFException during block transfer and repeated failures to serve blocks.\n\nCONTRIBUTING FACTORS:\n1. Network congestion or packet loss between DataNodes, leading to incomplete or corrupted block transfers.\n2. Insufficient network bandwidth or poor network configuration, resulting in delayed or failed block transfers.\n3. Outdated or misconfigured network protocols, causing data corruption or packet loss.\n\nCAUSAL CHAIN: Network congestion or packet loss (A)  ->  Insufficient network bandwidth or poor network configuration (B)  ->  Data corruption or block transfer failures (C)\n\nAFFECTED COMPONENTS: dfs.DataNode$DataXceiver, dfs.DataNode$PacketResponder, dfs.FSNamesystem, dfs.DataNode.",
+      "shap_explanation": "Anomaly Score: -0.0297 (more negative = more anomalous)\nTop contributing factors:\n  1. emb_130: SHAP=-0.0876 (\u2191 pushes toward anomaly)\n  2. emb_75: SHAP=-0.0493 (\u2191 pushes toward anomaly)\n  3. emb_227: SHAP=-0.0451 (\u2191 pushes toward anomaly)\n  4. emb_303: SHAP=-0.0429 (\u2191 pushes toward anomaly)\n  5. emb_71: SHAP=-0.0409 (\u2191 pushes toward anomaly)\n\nInterpretation: The semantic content of this log entry deviates significantly from the normal baseline in the highlighted dimensions, indicating an unusual system behaviour pattern not seen during training."
+    },
+    "evidence": {
+      "anomalous_log_count": 20,
+      "drift_events": 8,
+      "sample_logs": [
+        "081109 200000 106 INFO dfs.DataNode$DataXceiver: Receiving block blk_-8973152073595389538 src: /10.251.107.227:49017 dest: /10.251.203.80:50011",
+        "081109 200000 106 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_-8973152073595389538 terminating",
+        "081109 200000 106 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand2 blk_-8973152073595389538"
+      ],
+      "top_shap_dims": [
+        {
+          "dim": "emb_265",
+          "importance": 0.0441321686064126
+        },
+        {
+          "dim": "emb_142",
+          "importance": 0.04245562253019308
+        },
+        {
+          "dim": "emb_146",
+          "importance": 0.034103487889934295
+        },
+        {
+          "dim": "emb_241",
+          "importance": 0.03135880636372602
+        },
+        {
+          "dim": "emb_63",
+          "importance": 0.03080530735342762
+        }
+      ],
+      "anomalous_clusters": [
+        {
+          "cluster_id": 12,
+          "template": "Replication succeeded for block <*>",
+          "count": 43
+        },
+        {
+          "cluster_id": 4,
+          "template": "Served block <*> to /10.251.27.98",
+          "count": 2
+        },
+        {
+          "cluster_id": 1,
+          "template": "081109 200000 106 INFO dfs.DataNode$DataXceiver: Receiving block blk_-8973152073595389538 src: /10.251.107.227:49017 dest: /10.251.203.80:50011",
+          "count": 1
+        },
+        {
+          "cluster_id": 2,
+          "template": "081109 200000 106 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_-8973152073595389538 terminating",
+          "count": 1
+        }
+      ]
+    },
+    "recommendations": [
+      "Verify that the network protocols used by dfs.DataNode$DataXceiver and dfs.DataNode$PacketResponder are up-to-date and correctly configured, specifically checking for any outdated or misconfigured settings in the dfs.datanode.data.dir and dfs.datanode.packet.responder properties.",
+      "Increase the network bandwidth allocated to dfs.DataNode$DataXceiver by modifying the dfs.datanode.data.dir property to include a higher value for dfs.datanode.data.dir.bandwidth, such as dfs.datanode.data.dir.bandwidth=1000000000.",
+      "Monitor the dfs.DataNode$DataXceiver and dfs.DataNode$PacketResponder logs for any signs of packet loss or corruption, specifically looking for errors related to EOFException and repeated failures to serve blocks.",
+      "Check the network congestion and packet loss between DataNodes by analyzing the dfs.datanode.data.dir.metrics and dfs.datanode.packet.responder.metrics, specifically looking for any anomalies in the dfs.datanode.data.dir.block.transfer.failures and dfs.datanode.packet.responder.packet.loss rates.",
+      "Implement a network health check to detect any network congestion or packet loss between DataNodes, and trigger a notification to the SRE team if the dfs.datanode.data.dir.metrics and dfs.datanode.packet.responder.metrics indicate any anomalies."
+    ]
+  }
+}

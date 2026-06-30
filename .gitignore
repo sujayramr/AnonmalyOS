@@ -1,9 +1,43 @@
+# Python
 backend-python/venv/
+backend-python/__pycache__/
+backend-python/src/__pycache__/
+backend-python/src/agents/__pycache__/
+backend-python/output/
+backend-python/models/
+backend-python/*.pyc
+backend-python/.env
+
+# Node
 backend-node/node_modules/
+backend-node/uploads/
+backend-node/.env
+
+# Frontend
 frontend/node_modules/
 frontend/build/
-backend-python/output/
-**/__pycache__/
-*.pyc
-backend-node/.env
-models/
+
+# Fine-tuning — model files are too large for GitHub
+finetune/finetuned_model/
+finetune/lora_adapter/
+finetune/__pycache__/
+
+# Large data files
+*.npy
+*.pkl
+*.pth
+*.log
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Logs
+*.log
+npm-debug.log*

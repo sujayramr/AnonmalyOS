@@ -1,0 +1,73 @@
+{
+  "incident_report": {
+    "generated_at": "2026-04-23 19:49:33",
+    "severity": "MEDIUM",
+    "risk_score": 40.6,
+    "trend": "decreasing",
+    "summary": {
+      "anomaly_analysis": "ANOMALY TYPE: Data Transfer Anomaly\n\nAFFECTED COMPONENTS:\n- dfs.DataNode$DataXceiver\n- dfs.DataNode$PacketResponder\n- dfs.FSNamesystem\n- dfs.DataNode\n\nSEVERITY: MEDIUM\nJustification: The anomaly involves a block transfer issue, but the system is still operational. However, repeated errors may lead to data inconsistencies.\n\nURGENCY: monitor\nReasoning: The risk score is decreasing, and there are no high-risk windows. The system is still operational, but continuous monitoring is required to prevent potential data loss or corruption.",
+      "root_cause": "PRIMARY ROOT CAUSE:\nThe primary root cause of the data transfer anomaly is a block transfer issue likely caused by a mismatch in the DataNode's DataXceiver and PacketResponder communication protocols. This mismatch is leading to KL drift events, resulting in a high KL score and potential data inconsistencies.\n\nCONTRIBUTING FACTORS:\n1. Inconsistent DataNode configuration\n2. Outdated or incompatible DataNode software\n3. Network congestion or packet loss\n\nCAUSAL CHAIN:\nDataNode configuration mismatch  ->  Inconsistent DataXceiver and PacketResponder communication protocols  ->  Block transfer issue\n\nAFFECTED COMPONENTS:\ndfs.DataNode$DataXceiver, dfs.DataNode$PacketResponder, dfs.FSNamesystem, dfs.DataNode",
+      "shap_explanation": "Anomaly Score: -0.0324 (more negative = more anomalous)\nTop contributing factors:\n  1. emb_130: SHAP=-0.0902 (\u2191 pushes toward anomaly)\n  2. emb_75: SHAP=-0.0519 (\u2191 pushes toward anomaly)\n  3. emb_227: SHAP=-0.0474 (\u2191 pushes toward anomaly)\n  4. emb_71: SHAP=-0.0456 (\u2191 pushes toward anomaly)\n  5. emb_136: SHAP=-0.0456 (\u2191 pushes toward anomaly)\n\nInterpretation: The semantic content of this log entry deviates significantly from the normal baseline in the highlighted dimensions, indicating an unusual system behaviour pattern not seen during training."
+    },
+    "evidence": {
+      "anomalous_log_count": 20,
+      "drift_events": 9,
+      "sample_logs": [
+        "081109 200000 180 INFO dfs.DataNode$DataXceiver: Receiving block blk_-1175981807313873482 src: /10.251.203.80:49010 dest: /10.251.27.98:50010",
+        "081109 200000 180 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_-1175981807313873482 terminating",
+        "081109 200000 180 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand8 blk_-1175981807313873482"
+      ],
+      "top_shap_dims": [
+        {
+          "dim": "emb_75",
+          "importance": 0.03589642243208363
+        },
+        {
+          "dim": "emb_315",
+          "importance": 0.034474298032768996
+        },
+        {
+          "dim": "emb_149",
+          "importance": 0.02568059369046241
+        },
+        {
+          "dim": "emb_41",
+          "importance": 0.025568852712679647
+        },
+        {
+          "dim": "emb_263",
+          "importance": 0.023311928370594977
+        }
+      ],
+      "anomalous_clusters": [
+        {
+          "cluster_id": 9,
+          "template": "081109 <*> <*> ERROR dfs.DataNode$DataXceiver: writeBlock <*> got exception java.net.SocketTimeoutException: Read timed out",
+          "count": 153
+        },
+        {
+          "cluster_id": 10,
+          "template": "BLOCK* NameSystem.allocateBlock: Cannot allocate block <*> insufficient replication factor",
+          "count": 129
+        },
+        {
+          "cluster_id": 12,
+          "template": "Replication succeeded for block <*>",
+          "count": 89
+        },
+        {
+          "cluster_id": 7,
+          "template": "BLOCK* NameSystem.addStoredBlock: Invalid block blkList for <*>",
+          "count": 66
+        }
+      ]
+    },
+    "recommendations": [
+      "Verify that all DataNodes in cluster_id=9, 10, 12, and 7 are running the latest compatible version of the DataNode software by checking the dfs.DataNode$DataXceiver and dfs.DataNode$PacketResponder logs for any version mismatch warnings.",
+      "Check the dfs.DataNode$DataXceiver and dfs.DataNode$PacketResponder configuration files on all affected DataNodes to ensure they are consistent and match the cluster's template configuration.",
+      "Monitor the dfs.FSNamesystem metrics for KL drift events and high KL scores, and trigger an alert when the KL score exceeds 10 to prevent potential data inconsistencies.",
+      "Investigate network congestion or packet loss on the affected clusters by analyzing the network interface metrics, such as dfs.DataNode$DataXceiver's writeBlock latency and dfs.DataNode$PacketResponder's packet loss rate.",
+      "Run a cluster-wide dfs.DataNode$DataXceiver and dfs.DataNode$PacketResponder restart on all affected DataNodes to reset their communication protocols and resolve any potential block transfer issues."
+    ]
+  }
+}

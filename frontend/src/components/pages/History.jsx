@@ -1,3 +1,4 @@
+// D:\AnomalyOS_MERN\frontend\src\components\pages\History.jsx
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import { motion } from "framer-motion";
@@ -8,7 +9,7 @@ export default function History() {
   const [runs,    setRuns]    = useState([]);
   const [loading, setLoading] = useState(true);
   const [error,   setError]   = useState(null);
-
+  
   useEffect(() => {
     axios.get("/api/runs")
       .then(r  => setRuns(r.data))

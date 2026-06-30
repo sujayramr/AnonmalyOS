@@ -1,0 +1,73 @@
+{
+  "incident_report": {
+    "generated_at": "2026-04-28 19:53:52",
+    "severity": "HIGH",
+    "risk_score": 50.8,
+    "trend": "stable",
+    "summary": {
+      "anomaly_analysis": "ANOMALY TYPE: Data corruption or incomplete data transfer issue\n\nAFFECTED COMPONENTS:\n- dfs.DataNode$DataXceiver\n- dfs.DataNode$PacketResponder\n- dfs.FSNamesystem\n- dfs.DataNode\n\nSEVERITY: HIGH\nJustification: The presence of an EOFException (End Of File Exception) in the log indicates a potential data corruption or incomplete data transfer issue, which can lead to data loss or inconsistencies.\n\nURGENCY: immediate\nReasoning: The high risk score and stable trend indicate a persistent issue that requires immediate attention to prevent further data corruption or loss.",
+      "root_cause": "PRIMARY ROOT CAUSE: \nThe primary root cause of the data corruption or incomplete data transfer issue appears to be a problem with the dfs.DataNode$DataXceiver component, which is responsible for handling data transfers between nodes. The presence of an EOFException in the log suggests that the DataXceiver is not properly handling the end of a file transfer, leading to data corruption or incomplete data transfer.\n\nCONTRIBUTING FACTORS:\n1. Insufficient buffer size in dfs.DataNode$DataXceiver, causing data to be truncated or lost during transfer.\n2. Inefficient packet handling in dfs.DataNode$PacketResponder, leading to delays or failures in data transfer.\n3. Inadequate monitoring and logging in dfs.FSNamesystem, making it difficult to detect and diagnose data corruption issues.\n\nCAUSAL CHAIN: \nDataXceiver  ->  PacketResponder  ->  FSNamesystem\n\nAFFECTED COMPONENTS: dfs.DataNode$DataXceiver, dfs.DataNode$PacketResponder, dfs.FSNamesystem, dfs.DataNode",
+      "shap_explanation": "Anomaly Score: -0.0297 (more negative = more anomalous)\nTop contributing factors:\n  1. emb_130: SHAP=-0.0879 (\u2191 pushes toward anomaly)\n  2. emb_75: SHAP=-0.0488 (\u2191 pushes toward anomaly)\n  3. emb_227: SHAP=-0.0475 (\u2191 pushes toward anomaly)\n  4. emb_303: SHAP=-0.0445 (\u2191 pushes toward anomaly)\n  5. emb_71: SHAP=-0.0391 (\u2191 pushes toward anomaly)\n\nInterpretation: The semantic content of this log entry deviates significantly from the normal baseline in the highlighted dimensions, indicating an unusual system behaviour pattern not seen during training."
+    },
+    "evidence": {
+      "anomalous_log_count": 20,
+      "drift_events": 8,
+      "sample_logs": [
+        "081109 200000 106 INFO dfs.DataNode$DataXceiver: Receiving block blk_-8973152073595389538 src: /10.251.107.227:49017 dest: /10.251.203.80:50011",
+        "081109 200000 106 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_-8973152073595389538 terminating",
+        "081109 200000 106 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand2 blk_-8973152073595389538"
+      ],
+      "top_shap_dims": [
+        {
+          "dim": "emb_265",
+          "importance": 0.04610826919027607
+        },
+        {
+          "dim": "emb_142",
+          "importance": 0.0422314002127852
+        },
+        {
+          "dim": "emb_146",
+          "importance": 0.03439952068431304
+        },
+        {
+          "dim": "emb_321",
+          "importance": 0.032646223913878225
+        },
+        {
+          "dim": "emb_63",
+          "importance": 0.03158723846022038
+        }
+      ],
+      "anomalous_clusters": [
+        {
+          "cluster_id": 12,
+          "template": "Replication succeeded for block <*>",
+          "count": 43
+        },
+        {
+          "cluster_id": 4,
+          "template": "Served block <*> to /10.251.27.98",
+          "count": 2
+        },
+        {
+          "cluster_id": 1,
+          "template": "081109 200000 106 INFO dfs.DataNode$DataXceiver: Receiving block blk_-8973152073595389538 src: /10.251.107.227:49017 dest: /10.251.203.80:50011",
+          "count": 1
+        },
+        {
+          "cluster_id": 2,
+          "template": "081109 200000 106 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_-8973152073595389538 terminating",
+          "count": 1
+        }
+      ]
+    },
+    "recommendations": [
+      "Increase the buffer size in dfs.DataNode$DataXceiver to 1024KB to prevent data truncation or loss during transfer.",
+      "Implement a packet handling optimization in dfs.DataNode$PacketResponder to reduce delays or failures in data transfer by adding a 200ms timeout for packet responses.",
+      "Configure dfs.FSNamesystem to log data transfer events at the DEBUG level to improve monitoring and logging of data corruption issues.",
+      "Monitor the dfs.DataNode$DataXceiver component for EOFExceptions and trigger a alert when the error rate exceeds 0.1% to detect potential data corruption issues.",
+      "Verify that dfs.DataNode$PacketResponder is properly handling packet responses by checking the packet response rate against the expected rate of 500 packets per second."
+    ]
+  }
+}

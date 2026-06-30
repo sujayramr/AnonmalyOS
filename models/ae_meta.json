@@ -1,0 +1,1 @@
+{"ae_threshold": 3.5740697057917714e-05, "ae_error_mean": 8.09672383184079e-06, "ae_error_std": 5.030617750551552e-05, "ae_zscore_thr": 2.5, "embedding_dim": 384, "ae_threshold_pct": 95, "contamination": 0.2}

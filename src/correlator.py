@@ -1,9 +1,6 @@
 """
 Step 6: Cross-Node Causal Correlation via Time-Lag Analysis
 File: src/correlator.py
-
-Uses cross-correlation on anomaly signals from different nodes
-to identify which node's anomalies precede others (potential root cause).
 """
 
 import numpy as np

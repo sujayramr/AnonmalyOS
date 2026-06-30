@@ -1,0 +1,73 @@
+{
+  "incident_report": {
+    "generated_at": "2026-04-23 19:44:55",
+    "severity": "MEDIUM",
+    "risk_score": 40.6,
+    "trend": "decreasing",
+    "summary": {
+      "anomaly_analysis": "ANOMALY TYPE: Data corruption or incomplete block transfer issue\n\nAFFECTED COMPONENTS:\n- dfs.DataNode$DataXceiver\n- dfs.DataNode$PacketResponder\n- dfs.FSNamesystem\n- dfs.DataNode\n\nSEVERITY: MEDIUM\nJustification: The anomaly involves data corruption and incomplete block transfer, which could lead to data loss or inconsistencies, but the risk score is not extremely high.\n\nURGENCY: monitor\nReasoning: The risk score is decreasing and there are no high-risk windows, suggesting that the issue may be contained or resolving itself. However, continued monitoring is necessary to ensure the system's stability.",
+      "root_cause": "PRIMARY ROOT CAUSE: \nThe primary root cause of this anomaly appears to be a data corruption or incomplete block transfer issue in the dfs.DataNode$DataXceiver and dfs.DataNode$PacketResponder components. This is likely due to a miscommunication between these components, resulting in corrupted or incomplete data being transferred.\n\nCONTRIBUTING FACTORS:\n1. Insufficient network bandwidth or congestion, leading to packet loss or corruption.\n2. Outdated or incompatible software versions in the dfs.DataNode components.\n3. Inadequate configuration or tuning of the dfs.DataNode$DataXceiver and dfs.DataNode$PacketResponder components.\n\nCAUSAL CHAIN: \ndfs.DataNode$DataXceiver  ->  dfs.DataNode$PacketResponder  ->  dfs.FSNamesystem\n\nAFFECTED COMPONENTS: dfs.DataNode$DataXceiver, dfs.DataNode$PacketResponder, dfs.FSNamesystem, dfs.DataNode",
+      "shap_explanation": "Anomaly Score: -0.0324 (more negative = more anomalous)\nTop contributing factors:\n  1. emb_130: SHAP=-0.0907 (\u2191 pushes toward anomaly)\n  2. emb_75: SHAP=-0.0535 (\u2191 pushes toward anomaly)\n  3. emb_227: SHAP=-0.0483 (\u2191 pushes toward anomaly)\n  4. emb_136: SHAP=-0.0471 (\u2191 pushes toward anomaly)\n  5. emb_71: SHAP=-0.0424 (\u2191 pushes toward anomaly)\n\nInterpretation: The semantic content of this log entry deviates significantly from the normal baseline in the highlighted dimensions, indicating an unusual system behaviour pattern not seen during training."
+    },
+    "evidence": {
+      "anomalous_log_count": 20,
+      "drift_events": 9,
+      "sample_logs": [
+        "081109 200000 180 INFO dfs.DataNode$DataXceiver: Receiving block blk_-1175981807313873482 src: /10.251.203.80:49010 dest: /10.251.27.98:50010",
+        "081109 200000 180 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_-1175981807313873482 terminating",
+        "081109 200000 180 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand8 blk_-1175981807313873482"
+      ],
+      "top_shap_dims": [
+        {
+          "dim": "emb_75",
+          "importance": 0.03774599086679517
+        },
+        {
+          "dim": "emb_315",
+          "importance": 0.03272991894779262
+        },
+        {
+          "dim": "emb_41",
+          "importance": 0.027157487726863484
+        },
+        {
+          "dim": "emb_149",
+          "importance": 0.026372540597687483
+        },
+        {
+          "dim": "emb_330",
+          "importance": 0.023536025197245184
+        }
+      ],
+      "anomalous_clusters": [
+        {
+          "cluster_id": 9,
+          "template": "081109 <*> <*> ERROR dfs.DataNode$DataXceiver: writeBlock <*> got exception java.net.SocketTimeoutException: Read timed out",
+          "count": 153
+        },
+        {
+          "cluster_id": 10,
+          "template": "BLOCK* NameSystem.allocateBlock: Cannot allocate block <*> insufficient replication factor",
+          "count": 129
+        },
+        {
+          "cluster_id": 12,
+          "template": "Replication succeeded for block <*>",
+          "count": 89
+        },
+        {
+          "cluster_id": 7,
+          "template": "BLOCK* NameSystem.addStoredBlock: Invalid block blkList for <*>",
+          "count": 66
+        }
+      ]
+    },
+    "recommendations": [
+      "Update the dfs.DataNode components to the latest compatible software version by running the command 'hadoop distcp /path/to/latest/version dfs.datanode' on all affected nodes to ensure they are running the most recent version.",
+      "Increase the network bandwidth or alleviate congestion by upgrading the network interface cards on the dfs.DataNode nodes to 10GigE or higher, and reconfiguring the network switches to prioritize dfs.DataNode traffic.",
+      "Review and adjust the configuration of the dfs.DataNode$DataXceiver and dfs.DataNode$PacketResponder components by checking the dfs.datanode.data.xceiver.hosts and dfs.datanode.packetresponder.hosts properties in the hdfs-site.xml file to ensure they are correctly set.",
+      "Monitor the dfs.DataNode$DataXceiver and dfs.DataNode$PacketResponder components for packet loss or corruption by checking the dfs.datanode.data.xceiver.packetloss and dfs.datanode.packetresponder.packetloss metrics in the Hadoop metrics system.",
+      "Run a full block transfer and replication check on the dfs.FSNamesystem component by executing the command 'hadoop fsck /' on the NameNode to identify and repair any corrupted or incomplete blocks."
+    ]
+  }
+}
